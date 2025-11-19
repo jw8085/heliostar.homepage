@@ -1,0 +1,1084 @@
+/* 2025 Revenue Structure Section */
+#revenue-2025 .revenue-2025-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.revenue-2025-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border: 2px solid #f0f0f0;
+}
+
+.revenue-2025-card.highlight {
+    border: 2px solid var(--primary-color);
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+}
+
+.revenue-2025-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,102,204,0.15);
+}
+
+.revenue-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+}
+
+.revenue-2025-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+.revenue-amount {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    margin: 1rem 0;
+}
+
+.revenue-percentage {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.revenue-growth-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+    padding: 2rem;
+    background: linear-gradient(135deg, #f6f9ff 0%, #fff 100%);
+    border-radius: 16px;
+}
+
+.growth-stat {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.growth-stat i {
+    font-size: 3rem;
+    color: var(--secondary-color);
+}
+
+.growth-number {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--primary-color);
+}
+
+.growth-label {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* Technology Section */
+#technology .tech-highlight {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.tech-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-highlight h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.tech-desc {
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+.tech-features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.tech-feature {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.tech-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,102,204,0.15);
+}
+
+.tech-feature i {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.tech-feature h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--dark-color);
+}
+
+.competitive-comparison {
+    margin: 4rem 0;
+}
+
+.competitive-comparison h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.comparison-table-wrapper {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 1.2rem;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.comparison-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+.comparison-table th {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.comparison-table .highlight-col {
+    background: #f6f9ff;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.comparison-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+/* Track Record Section */
+#track-record .track-record-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.track-record-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    position: relative;
+    border: 2px solid #f0f0f0;
+}
+
+.track-record-card.highlight {
+    border: 2px solid var(--primary-color);
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+}
+
+.track-record-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(0,102,204,0.2);
+}
+
+.track-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.track-badge.success {
+    background: linear-gradient(135deg, #00aa66, #00cc77);
+    color: white;
+}
+
+.track-badge.holding {
+    background: linear-gradient(135deg, var(--primary-color), #0077ff);
+    color: white;
+}
+
+.track-badge.ipo {
+    background: linear-gradient(135deg, #ff6b35, #ff8855);
+    color: white;
+}
+
+.company-logo {
+    width: 80px;
+    height: 80px;
+    margin: 2rem auto 1.5rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: white;
+}
+
+.track-record-card h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--dark-color);
+}
+
+.investment-details {
+    margin-top: 1.5rem;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.detail-label {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.detail-value {
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.return-rate {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.return-rate.success {
+    background: linear-gradient(135deg, var(--secondary-color), #00cc77);
+    color: white;
+}
+
+.return-rate i {
+    margin-right: 0.5rem;
+}
+
+.track-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+    padding: 2rem;
+    background: linear-gradient(135deg, #f6f9ff 0%, #fff 100%);
+    border-radius: 16px;
+}
+
+.summary-stat {
+    text-align: center;
+}
+
+.summary-stat.highlight {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 12px;
+    padding: 1.5rem;
+    color: white;
+}
+
+.summary-number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--primary-color);
+}
+
+.summary-stat.highlight .summary-number {
+    color: white;
+}
+
+.summary-label {
+    font-size: 1rem;
+    color: #666;
+    margin-top: 0.5rem;
+}
+
+.summary-stat.highlight .summary-label {
+    color: rgba(255,255,255,0.9);
+}
+
+.philosophy-box {
+    background: linear-gradient(135deg, #1a1a2e, #2a2a3e);
+    color: white;
+    padding: 3rem;
+    border-radius: 20px;
+    margin-top: 3rem;
+    position: relative;
+}
+
+.philosophy-box i {
+    font-size: 3rem;
+    opacity: 0.3;
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+}
+
+.philosophy-box blockquote {
+    margin: 0;
+    padding-left: 4rem;
+}
+
+.philosophy-box p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+/* Private Investment Section */
+#private-investment .exit-cases {
+    display: grid;
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.exit-case {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.exit-case.featured {
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+    border: 3px solid var(--primary-color);
+}
+
+.exit-case:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,102,204,0.15);
+}
+
+.case-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.case-header i {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
+
+.case-header h3 {
+    font-size: 1.8rem;
+    flex: 1;
+}
+
+.case-badge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: white;
+}
+
+.case-badge.legendary {
+    background: linear-gradient(135deg, #ff6b35, #ff8855);
+}
+
+.case-badge.success {
+    background: linear-gradient(135deg, var(--secondary-color), #00cc77);
+}
+
+.case-timeline {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 2rem 0;
+    padding: 2rem;
+    background: #f9f9f9;
+    border-radius: 12px;
+}
+
+.timeline-item {
+    flex: 1;
+}
+
+.timeline-year {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.timeline-content {
+    font-size: 1rem;
+}
+
+.timeline-arrow {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    font-weight: 900;
+}
+
+.case-result {
+    text-align: center;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.case-content {
+    padding: 1rem 0;
+}
+
+.case-content p {
+    margin: 1rem 0;
+    font-size: 1.1rem;
+}
+
+.comparison-box {
+    margin: 3rem 0;
+    padding: 2rem;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.comparison-box h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.investment-comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.investment-comparison-table th,
+.investment-comparison-table td {
+    padding: 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.investment-comparison-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+.investment-comparison-table .highlight-col {
+    background: #f6f9ff;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* BW Structure Section */
+#bw-structure .bw-intro {
+    margin: 3rem 0;
+}
+
+.bw-definition {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.bw-definition h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.bw-definition h3 i {
+    margin-right: 1rem;
+}
+
+.bw-definition p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+.bw-benefits {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.1rem;
+}
+
+.benefit-item i {
+    font-size: 2rem;
+}
+
+.bw-conditions {
+    margin: 4rem 0;
+}
+
+.bw-conditions h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.conditions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.condition-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.condition-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,102,204,0.15);
+}
+
+.condition-card i {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.condition-card h4 {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.condition-card p {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+.bw-example {
+    margin: 4rem 0;
+    padding: 3rem;
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+    border-radius: 20px;
+}
+
+.bw-example h3 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.example-scenario {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+    color: #666;
+}
+
+.calculation-steps {
+    display: grid;
+    gap: 2rem;
+}
+
+.calc-step {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.calc-step.highlight {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+.calc-step.highlight .step-number {
+    background: white;
+    color: var(--primary-color);
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-content h4 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.calc-step.highlight .step-content h4 {
+    color: white;
+}
+
+.step-content p {
+    margin: 0.5rem 0;
+    font-size: 1.05rem;
+}
+
+.total-return {
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 2px solid rgba(255,255,255,0.3);
+}
+
+.exit-scenarios {
+    margin: 4rem 0;
+}
+
+.exit-scenarios h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.scenario-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.scenario-table th,
+.scenario-table td {
+    padding: 1.2rem;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.scenario-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+.scenario-table .featured-row {
+    background: #f6f9ff;
+    font-weight: 700;
+}
+
+.scenario-table .highlight {
+    color: var(--secondary-color);
+    font-weight: 900;
+    font-size: 1.2rem;
+}
+
+/* Valuation Section */
+#valuation .valuation-intro {
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 2rem 0;
+    padding: 2rem;
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+    border-radius: 16px;
+}
+
+.valuation-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    margin: 3rem 0;
+}
+
+.valuation-table th,
+.valuation-table td {
+    padding: 1.2rem;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.valuation-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+.valuation-table .featured-row {
+    background: #f6f9ff;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.valuation-table .highlight {
+    color: var(--secondary-color);
+    font-weight: 900;
+}
+
+.valuation-analysis {
+    margin: 4rem 0;
+}
+
+.valuation-analysis h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.analysis-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.analysis-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,102,204,0.15);
+}
+
+.analysis-card i {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.analysis-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+/* Exit Strategy Section */
+#exit-strategy .exit-paths {
+    display: grid;
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.exit-path {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.path-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.path-header i {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
+
+.path-header h3 {
+    font-size: 1.8rem;
+    color: var(--dark-color);
+}
+
+.target-companies,
+.ipo-details,
+.expected-value {
+    margin: 1.5rem 0;
+}
+
+.target-companies h4,
+.ipo-info h4,
+.expected-value h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #666;
+}
+
+.company-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.company-tag {
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+    border: 2px solid var(--primary-color);
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    color: var(--primary-color);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.ipo-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.ipo-info {
+    padding: 1.5rem;
+    background: #f9f9f9;
+    border-radius: 12px;
+}
+
+.market-values {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.market-value {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+    border-radius: 12px;
+    border: 2px solid var(--primary-color);
+}
+
+.market-name {
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.market-cap {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+.exit-timeline {
+    margin: 4rem 0;
+}
+
+.exit-timeline h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.timeline-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.timeline-table th,
+.timeline-table td {
+    padding: 1.2rem;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.timeline-table thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+.timeline-table .featured-row {
+    background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.liquidity-badge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.liquidity-badge.partial {
+    background: #ffeaa7;
+    color: #d63031;
+}
+
+.liquidity-badge.active {
+    background: #74b9ff;
+    color: #0984e3;
+}
+
+.liquidity-badge.full {
+    background: #55efc4;
+    color: #00b894;
+}
+
+.liquidity-badge.exit {
+    background: linear-gradient(135deg, var(--secondary-color), #00cc77);
+    color: white;
+    font-weight: 700;
+}
+
+.exit-advantages {
+    margin: 3rem 0;
+}
+
+.exit-advantages h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.advantage-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.advantage-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,102,204,0.15);
+}
+
+.advantage-card i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.advantage-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .revenue-2025-grid,
+    .tech-features-grid,
+    .track-record-grid,
+    .conditions-grid,
+    .analysis-grid,
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .case-timeline {
+        flex-direction: column;
+    }
+    
+    .timeline-arrow {
+        transform: rotate(90deg);
+    }
+    
+    .bw-benefits {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .comparison-table-wrapper,
+    .valuation-table {
+        font-size: 0.85rem;
+    }
+    
+    .company-tags {
+        flex-direction: column;
+    }
+    
+    .company-tag {
+        justify-content: center;
+    }
+}
