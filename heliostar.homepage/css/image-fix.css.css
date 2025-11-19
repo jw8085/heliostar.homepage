@@ -1,0 +1,170 @@
+/* ===================================
+   Image Loading & Error Handling
+   이미지 로딩 및 에러 처리
+   =================================== */
+
+/* Lazy Loading Placeholder */
+img[loading="lazy"] {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s ease-in-out infinite;
+    min-height: 200px;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Image Loaded State */
+img[loading="lazy"].loaded {
+    animation: none;
+    background: transparent;
+}
+
+/* Image Error State - Hide Gracefully */
+img[onerror] {
+    transition: opacity 0.3s ease;
+}
+
+img[style*="display: none"] {
+    opacity: 0;
+    height: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Lounge Image Container */
+.lounge-image {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+    background: #f5f5f5;
+}
+
+.lounge-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.lounge-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Gallery Image Container */
+.gallery-item {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f5f5f5;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Image Loading Spinner (Optional) */
+.lounge-image::before,
+.gallery-item::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f0f0f0;
+    border-top-color: #1a73e8;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.lounge-image.loading::before,
+.gallery-item.loading::before {
+    opacity: 1;
+}
+
+@keyframes spin {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* Image Error Fallback */
+.lounge-image::after,
+.gallery-item::after {
+    content: '이미지 로딩 중...';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #999;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.lounge-image.error::after,
+.gallery-item.error::after {
+    content: '이미지를 불러올 수 없습니다';
+    opacity: 1;
+}
+
+/* Responsive Images */
+@media (max-width: 768px) {
+    .lounge-image {
+        height: 200px;
+    }
+    
+    .gallery-item {
+        height: 250px;
+    }
+}
+
+/* Smooth Fade In */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+img.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* Image Optimization */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* WebP Support Detection (Progressive Enhancement) */
+.webp .lounge-image img,
+.webp .gallery-item img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+}
